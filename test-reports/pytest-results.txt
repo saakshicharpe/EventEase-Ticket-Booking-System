@@ -1,0 +1,38 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- /Users/saakshicharpe/event-ticket-booking/backend/venv/bin/python3.11
+cachedir: .pytest_cache
+rootdir: /Users/saakshicharpe/event-ticket-booking/backend
+plugins: anyio-4.16.0
+collecting ... collected 23 items
+
+tests/test_auth.py::test_user_registration PASSED                        [  4%]
+tests/test_auth.py::test_duplicate_email_registration PASSED             [  8%]
+tests/test_auth.py::test_user_login PASSED                               [ 13%]
+tests/test_auth.py::test_login_with_wrong_password PASSED                [ 17%]
+tests/test_auth.py::test_get_profile_with_token PASSED                   [ 21%]
+tests/test_auth.py::test_get_profile_without_token PASSED                [ 26%]
+tests/test_bookings.py::test_book_event_success PASSED                   [ 30%]
+tests/test_bookings.py::test_booking_more_than_available_seats PASSED    [ 34%]
+tests/test_bookings.py::test_booking_zero_tickets PASSED                 [ 39%]
+tests/test_bookings.py::test_booking_nonexistent_event PASSED            [ 43%]
+tests/test_bookings.py::test_booking_without_login PASSED                [ 47%]
+tests/test_bookings.py::test_list_my_bookings PASSED                     [ 52%]
+tests/test_bookings.py::test_user_sees_only_own_bookings PASSED          [ 56%]
+tests/test_bookings.py::test_cancel_booking_success PASSED               [ 60%]
+tests/test_bookings.py::test_user_cannot_cancel_another_users_booking PASSED [ 65%]
+tests/test_bookings.py::test_booking_cannot_be_cancelled_twice PASSED    [ 69%]
+tests/test_bookings.py::test_cancellation_restores_available_seats PASSED [ 73%]
+tests/test_bookings.py::test_cannot_book_past_event PASSED               [ 78%]
+tests/test_bookings.py::test_cannot_cancel_after_event_starts PASSED     [ 82%]
+tests/test_events.py::test_create_event PASSED                           [ 86%]
+tests/test_events.py::test_add_seats PASSED                              [ 91%]
+tests/test_health.py::test_root_endpoint PASSED                          [ 95%]
+tests/test_health.py::test_health_endpoint PASSED                        [100%]
+
+=============================== warnings summary ===============================
+venv/lib/python3.11/site-packages/fastapi/testclient.py:1
+  /Users/saakshicharpe/event-ticket-booking/backend/venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 23 passed, 1 warning in 1.66s =========================
